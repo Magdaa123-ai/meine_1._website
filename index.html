@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Flächen Rechner</title>
+</head>
+<body>
+
+<h1>Flächen Rechner 📐</h1>
+
+<p>Länge:</p>
+<input id="laenge" type="number">
+
+<p>Breite:</p>
+<input id="breite" type="number">
+
+<br><br>
+<button onclick="berechne()">Berechnen</button>
+
+<p id="ergebnis"></p>
+
+<script>
+function berechne() {
+  let l = document.getElementById("laenge").value;
+  let b = document.getElementById("breite").value;
+
+  let flaeche = l * b;
+
+  document.getElementById("ergebnis").innerText = 
+    "Fläche: " + flaeche;
+}
+</script>
+
+</body>
+</html>
